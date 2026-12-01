@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		43C76E4B30BD947000B0C761 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43C76E4A30BD947000B0C761 /* WidgetKit.framework */; };
+		43C76E4D30BD947000B0C761 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43C76E4C30BD947000B0C761 /* SwiftUI.framework */; };
+		43C76E5830BD947100B0C761 /* AtomicWillWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 43C76E4830BD947000B0C761 /* AtomicWillWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		436A0B492DE0B0120030C394 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,68 @@
 			remoteGlobalIDString = 436A0B372DE0B0110030C394;
 			remoteInfo = AtomicWill;
 		};
+		43C76E5630BD947100B0C761 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 436A0B302DE0B0110030C394 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 43C76E4730BD947000B0C761;
+			remoteInfo = AtomicWillWidgetsExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		43C76E5930BD947100B0C761 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				43C76E5830BD947100B0C761 /* AtomicWillWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		436A0B382DE0B0110030C394 /* AtomicWill.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AtomicWill.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		436A0B482DE0B0120030C394 /* AtomicWillTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AtomicWillTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		436A0B522DE0B0120030C394 /* AtomicWillUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AtomicWillUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		43C76E4830BD947000B0C761 /* AtomicWillWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AtomicWillWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		43C76E4A30BD947000B0C761 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = /System/Library/Frameworks/WidgetKit.framework; sourceTree = "<absolute>"; };
+		43C76E4C30BD947000B0C761 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = /System/Library/Frameworks/SwiftUI.framework; sourceTree = "<absolute>"; };
+		43C76E5E30BD948400B0C761 /* AtomicWillWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AtomicWillWidgetsExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		43C76E5C30BD947100B0C761 /* Exceptions for "AtomicWillWidgets" folder in "AtomicWillWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 43C76E4730BD947000B0C761 /* AtomicWillWidgetsExtension */;
+		};
+		43C76E5D30BD947100B0C762 /* Exceptions for "AtomicWill" folder in "AtomicWillWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/Persistence.swift,
+				Intents/HabitEntity.swift,
+				Intents/HabitIntents.swift,
+				Models/Habit.swift,
+				Models/HabitAppearance.swift,
+				Models/HabitScheduling.swift,
+				Views/DayRingView.swift,
+			);
+			target = 43C76E4730BD947000B0C761 /* AtomicWillWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		436A0B3A2DE0B0110030C394 /* AtomicWill */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				43C76E5D30BD947100B0C762 /* Exceptions for "AtomicWill" folder in "AtomicWillWidgetsExtension" target */,
+			);
 			path = AtomicWill;
 			sourceTree = "<group>";
 		};
@@ -43,6 +100,14 @@
 		436A0B552DE0B0120030C394 /* AtomicWillUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AtomicWillUITests;
+			sourceTree = "<group>";
+		};
+		43C76E4E30BD947000B0C761 /* AtomicWillWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				43C76E5C30BD947100B0C761 /* Exceptions for "AtomicWillWidgets" folder in "AtomicWillWidgetsExtension" target */,
+			);
+			path = AtomicWillWidgets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +134,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		43C76E4530BD947000B0C761 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43C76E4D30BD947000B0C761 /* SwiftUI.framework in Frameworks */,
+				43C76E4B30BD947000B0C761 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		436A0B2F2DE0B0110030C394 = {
 			isa = PBXGroup;
 			children = (
+				43C76E5E30BD948400B0C761 /* AtomicWillWidgetsExtension.entitlements */,
 				436A0B3A2DE0B0110030C394 /* AtomicWill */,
 				436A0B4B2DE0B0120030C394 /* AtomicWillTests */,
 				436A0B552DE0B0120030C394 /* AtomicWillUITests */,
+				43C76E4E30BD947000B0C761 /* AtomicWillWidgets */,
+				43C76E4930BD947000B0C761 /* Frameworks */,
 				436A0B392DE0B0110030C394 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +165,18 @@
 				436A0B382DE0B0110030C394 /* AtomicWill.app */,
 				436A0B482DE0B0120030C394 /* AtomicWillTests.xctest */,
 				436A0B522DE0B0120030C394 /* AtomicWillUITests.xctest */,
+				43C76E4830BD947000B0C761 /* AtomicWillWidgetsExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		43C76E4930BD947000B0C761 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				43C76E4A30BD947000B0C761 /* WidgetKit.framework */,
+				43C76E4C30BD947000B0C761 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +189,12 @@
 				436A0B342DE0B0110030C394 /* Sources */,
 				436A0B352DE0B0110030C394 /* Frameworks */,
 				436A0B362DE0B0110030C394 /* Resources */,
+				43C76E5930BD947100B0C761 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				43C76E5730BD947100B0C761 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				436A0B3A2DE0B0110030C394 /* AtomicWill */,
@@ -163,6 +252,28 @@
 			productReference = 436A0B522DE0B0120030C394 /* AtomicWillUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		43C76E4730BD947000B0C761 /* AtomicWillWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43C76E5D30BD947100B0C761 /* Build configuration list for PBXNativeTarget "AtomicWillWidgetsExtension" */;
+			buildPhases = (
+				43C76E4430BD947000B0C761 /* Sources */,
+				43C76E4530BD947000B0C761 /* Frameworks */,
+				43C76E4630BD947000B0C761 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				43C76E4E30BD947000B0C761 /* AtomicWillWidgets */,
+			);
+			name = AtomicWillWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = AtomicWillWidgetsExtension;
+			productReference = 43C76E4830BD947000B0C761 /* AtomicWillWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -170,7 +281,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1630;
+				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					436A0B372DE0B0110030C394 = {
@@ -183,6 +294,9 @@
 					436A0B512DE0B0120030C394 = {
 						CreatedOnToolsVersion = 16.3;
 						TestTargetID = 436A0B372DE0B0110030C394;
+					};
+					43C76E4730BD947000B0C761 = {
+						CreatedOnToolsVersion = 27.2;
 					};
 				};
 			};
@@ -203,6 +317,7 @@
 				436A0B372DE0B0110030C394 /* AtomicWill */,
 				436A0B472DE0B0120030C394 /* AtomicWillTests */,
 				436A0B512DE0B0120030C394 /* AtomicWillUITests */,
+				43C76E4730BD947000B0C761 /* AtomicWillWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +338,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		436A0B502DE0B0120030C394 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		43C76E4630BD947000B0C761 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +375,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		43C76E4430BD947000B0C761 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +394,11 @@
 			isa = PBXTargetDependency;
 			target = 436A0B372DE0B0110030C394 /* AtomicWill */;
 			targetProxy = 436A0B532DE0B0120030C394 /* PBXContainerItemProxy */;
+		};
+		43C76E5730BD947100B0C761 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 43C76E4730BD947000B0C761 /* AtomicWillWidgetsExtension */;
+			targetProxy = 43C76E5630BD947100B0C761 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -555,6 +689,94 @@
 			};
 			name = Release;
 		};
+		43C76E5A30BD947100B0C761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = AtomicWillWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 86PJR6H5Q3;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AtomicWillWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AtomicWillWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.dal.kucuk.AtomicWill.AtomicWillWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Debug;
+		};
+		43C76E5B30BD947100B0C761 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = AtomicWillWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 86PJR6H5Q3;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AtomicWillWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AtomicWillWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.dal.kucuk.AtomicWill.AtomicWillWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -590,6 +812,15 @@
 			buildConfigurations = (
 				436A0B632DE0B0120030C394 /* Debug */,
 				436A0B642DE0B0120030C394 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		43C76E5D30BD947100B0C761 /* Build configuration list for PBXNativeTarget "AtomicWillWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43C76E5A30BD947100B0C761 /* Debug */,
+				43C76E5B30BD947100B0C761 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
